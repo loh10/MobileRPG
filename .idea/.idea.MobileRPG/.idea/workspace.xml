@@ -6,9 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="84669dc6-d8cc-4ef5-a6b9-17583b7181e4" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.MobileRPG/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.MobileRPG/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Managers/StoryManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Managers/StoryManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Game.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Game.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/UI/Scripts/UITextDisplayer.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/UI/Scripts/UITextDisplayer.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Utils/Utils.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Utils/Utils.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -162,6 +160,9 @@
       <workItem from="1757520169356" duration="628000" />
       <workItem from="1757583402808" duration="4716000" />
       <workItem from="1757921590610" duration="580000" />
+      <workItem from="1757922389217" duration="196000" />
+      <workItem from="1758115288224" duration="52000" />
+      <workItem from="1758118320758" duration="923000" />
     </task>
     <servers />
   </component>

@@ -77,7 +77,6 @@ public static class Utils
     }
 
     public static string XmlMonsterName(string name)
-
     {
         string line = "";
         try
@@ -107,7 +106,6 @@ public static class Utils
 
         return line;
     }
-
 
     public static string XmlItemName(string line_name, EItemTypes type)
     {
